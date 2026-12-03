@@ -3,7 +3,7 @@
   <h1>Hi there, I'm <span style="color: #6366F1;">Prajul V P</span></h1>
 
   <p align="center">
-    <strong>Software Engineer &bull; Full-Stack &amp; Backend Developer</strong><br />
+    <strong>Full-Stack Software Engineer (Laravel • PHP • Python/Django • React) | Immediate Joiner</strong><br />
     <em>Building secure, high-performance web applications, robust APIs, and optimized databases.</em>
   </p>
 
